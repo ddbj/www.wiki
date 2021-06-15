@@ -3,10 +3,13 @@
 ***
 
 ## indexed_content
+
 ### 用途
 最もよく使われるテンプレートです。ページ左に、見出し要素（H2、H3）から成る目次が生成されます。
+
 ### `frontmatter`
 [title](https://github.com/ddbj/www/wiki/frontmatter#title) required
+
 [related_pages](https://github.com/ddbj/www/wiki/frontmatter#related_pages) optional
 
 ***
