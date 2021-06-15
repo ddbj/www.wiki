@@ -2,9 +2,10 @@
 ページの表題
 
 ## lang
-言語選択（日本語：ja、　英語：en）
+日英言語
 ``` yml
 lang: ja
+lang: en
 ```
 
 ## related_pages
