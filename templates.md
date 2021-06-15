@@ -10,7 +10,7 @@
 ### `frontmatter`
 [title](https://github.com/ddbj/www/wiki/frontmatter#title) required
 
-[lang]
+[lang](https://github.com/ddbj/www/wiki/frontmatter#lang) required
 
 [related_pages](https://github.com/ddbj/www/wiki/frontmatter#related_pages) optional
 
