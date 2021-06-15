@@ -10,6 +10,8 @@
 ### `frontmatter`
 [title](https://github.com/ddbj/www/wiki/frontmatter#title) required
 
+[lang]
+
 [related_pages](https://github.com/ddbj/www/wiki/frontmatter#related_pages) optional
 
 ***
