@@ -4,6 +4,6 @@
 ## related_pages
 関連ページ
 ### e.g.
-`related_pages:`
-  `- title: [ページタイトル]`
-    `url: [ページURL]`
+`related_pages:
+  - title: [ページタイトル]
+    url: [ページURL]`
