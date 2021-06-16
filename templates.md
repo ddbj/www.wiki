@@ -22,6 +22,13 @@
 ### 用途
 おおもとのテンプレートです。各種テンプレートはこのテンプレートを継承しています。
 
+### `frontmatter`
+[title](https://github.com/ddbj/www/wiki/frontmatter#title) required
+
+[lang](https://github.com/ddbj/www/wiki/frontmatter#lang) required
+
+[category](https://github.com/ddbj/www/wiki/frontmatter#category) required
+
 ***
 
 ## children
