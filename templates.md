@@ -43,5 +43,21 @@
 
 ***
 
+## post
+### 用途
+プレーンなテンプレートです。通常は使いません。サービス一覧トップ、活動トップ、ニューストップなど、機能的なページで使用しています。
+
+### `frontmatter`
+[title](https://github.com/ddbj/www/wiki/frontmatter#title) required
+
+[date](https://github.com/ddbj/www/wiki/frontmatter#date) required
+
+[author](https://github.com/ddbj/www/wiki/frontmatter#author) required
+
+[lang](https://github.com/ddbj/www/wiki/frontmatter#lang) required
+
+[category](https://github.com/ddbj/www/wiki/frontmatter#category) optional
+
+***
 
 
