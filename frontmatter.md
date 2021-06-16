@@ -3,6 +3,7 @@
 
 ## lang
 日英の言語選択
+### e.g.
 ``` yml
 lang: ja
 lang: en
