@@ -8,6 +8,13 @@ lang: ja
 lang: en
 ```
 
+## category
+カテゴリー
+### e.g.
+``` yml
+category: activities
+```
+
 ## related_pages
 関連ページ
 ### e.g.
