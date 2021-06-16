@@ -60,4 +60,22 @@
 
 ***
 
+## simple
+### 用途
+プレーンなテンプレートです。通常は使いません。サービス一覧トップ、活動トップ、ニューストップなど、機能的なページで使用しています。
+
+### `frontmatter`
+[title](https://github.com/ddbj/www/wiki/frontmatter#title) required
+
+[lang](https://github.com/ddbj/www/wiki/frontmatter#lang) required
+
+[category](https://github.com/ddbj/www/wiki/frontmatter#category) optional
+
+[db](https://github.com/ddbj/www/wiki/frontmatter#db) optional
+
+[tags](https://github.com/ddbj/www/wiki/frontmatter#tags) optional
+
+[date](https://github.com/ddbj/www/wiki/frontmatter#related_date) optional
+
+***
 
