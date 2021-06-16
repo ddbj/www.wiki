@@ -12,6 +12,8 @@
 
 [lang](https://github.com/ddbj/www/wiki/frontmatter#lang) required
 
+[category](https://github.com/ddbj/www/wiki/frontmatter#category) optional
+
 [related_pages](https://github.com/ddbj/www/wiki/frontmatter#related_pages) optional
 
 ***
