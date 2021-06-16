@@ -2,7 +2,7 @@
 ページの表題
 
 ## lang
-日英言語
+日英の言語選択
 ``` yml
 lang: ja
 lang: en
